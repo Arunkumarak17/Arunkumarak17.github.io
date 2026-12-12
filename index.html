@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#100b0c" />
+  <meta name="description" content="Arunkumar — Data Analyst | MIS & Reporting Specialist. SQL, Python, Power BI and Advanced Excel." />
+  <title>Arunkumar | Data Analyst Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#100b0c;--panel:#191112;--panel2:#211516;--line:#382326;--red:#f04438;--red2:#ff7868;--white:#f7eeee;--muted:#b99fa0;--mono:"DM Mono",monospace;--sans:"Manrope",sans-serif}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:86px}
+    body{background:var(--bg);color:var(--white);font-family:var(--sans);line-height:1.65;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-2;background:radial-gradient(ellipse at 75% 12%,#6f171b2b,transparent 35%),radial-gradient(ellipse at 10% 55%,#4a101a22,transparent 34%),linear-gradient(135deg,#100b0c,#130d0f 60%,#100b0c)}
+    body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.18'/%3E%3C/svg%3E")}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 44px));margin:auto}
+    .mono,.eyebrow,.kicker,.project-no,.meta{font-family:var(--mono);letter-spacing:.08em}
+    .topbar{position:fixed;top:0;left:0;right:0;z-index:50;background:#100b0cbd;backdrop-filter:blur(18px);border-bottom:1px solid #ffffff10}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between}
+    .brand{font-weight:800;letter-spacing:.1em;font-size:17px}.brand span{color:var(--red)}
+    .navlinks{display:flex;gap:29px;color:var(--muted);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.09em}
+    .navlinks a{transition:.25s}.navlinks a:hover,.navlinks a.active{color:var(--white)}
+    .navlinks a.active:after{content:"";display:block;height:2px;background:var(--red);margin-top:5px}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:1px solid var(--line);border-radius:4px;padding:12px 18px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;transition:.25s}
+    .btn{background:transparent;color:var(--white);font-family:var(--sans);cursor:pointer}
+    .nav-cta,.btn.primary{background:var(--red);border-color:var(--red);color:white;box-shadow:0 8px 30px #f0443824}
+    .nav-cta:hover,.btn.primary:hover{background:#ff5b4f;transform:translateY(-3px);box-shadow:0 12px 35px #f0443840}
+    .btn:hover{border-color:var(--red);transform:translateY(-3px)}
+    .menu{display:none;background:none;border:1px solid var(--line);color:white;padding:9px 12px;font-size:20px;cursor:pointer}
+    .hero{min-height:100vh;display:flex;align-items:center;padding:140px 0 85px;position:relative}
+    .hero-grid{display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:45px}
+    .kicker{color:var(--red2);font-size:11px;text-transform:uppercase;display:flex;align-items:center;gap:12px}
+    .kicker:before{content:"";width:34px;height:1px;background:var(--red)}
+    h1{font-size:clamp(48px,7vw,88px);line-height:1.02;letter-spacing:-.065em;margin:24px 0}
+    h1 .outline{color:transparent;-webkit-text-stroke:1px #f7eeeea8}
+    h1 .accent{color:var(--red)}
+    .intro{max-width:590px;color:var(--muted);font-size:16px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+    .hero-note{margin-top:35px;color:#806b6c;font:11px var(--mono);letter-spacing:.1em;text-transform:uppercase}
+    .hero-visual{position:relative;min-height:420px;display:grid;place-items:center}
+    .orbit{width:min(360px,75vw);aspect-ratio:1;border:1px solid #f0443848;border-radius:50%;position:relative;display:grid;place-items:center;animation:spin 28s linear infinite}
+    .orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #f0443829;border-radius:50%}
+    .orbit:before{inset:28px}.orbit:after{inset:64px}
+    .orbit-core{width:170px;height:170px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f75a4d,#701b20 68%,#241114);display:grid;place-items:center;box-shadow:0 0 80px #f0443835;animation:counterspin 28s linear infinite}
+    .orbit-core span{font:500 32px/1.2 var(--mono);text-align:center;max-width:130px}
+    .orbit-label{position:absolute;background:var(--panel);border:1px solid var(--line);padding:9px 13px;font:10px var(--mono);color:var(--red2);letter-spacing:.12em}
+    .orbit-label.one{top:12%;right:2%}.orbit-label.two{bottom:13%;left:0}.orbit-label.three{top:48%;left:-7%}
+    .scroll-cue{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);color:#8f7778;font:10px var(--mono);letter-spacing:.2em;text-transform:uppercase}
+    .scroll-cue:after{content:"";display:block;width:1px;height:35px;background:linear-gradient(var(--red),transparent);margin:10px auto 0}
+    @keyframes spin{to{transform:rotate(360deg)}}@keyframes counterspin{to{transform:rotate(-360deg)}}
+    section{padding:110px 0;border-top:1px solid #ffffff0d;position:relative}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:48px}
+    .eyebrow{font-size:11px;color:var(--red2);text-transform:uppercase}
+    h2{font-size:clamp(34px,5vw,56px);line-height:1.1;letter-spacing:-.055em;margin-top:12px}
+    .accent{color:var(--red)}
+    .section-side{color:var(--muted);font-size:13px;max-width:290px}
+    .about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px}
+    .about-stamp{border:1px solid var(--line);background:linear-gradient(145deg,#251719,#140e10);min-height:300px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+    .about-stamp:after{content:"AK";position:absolute;font-size:150px;font-weight:800;color:#f044380d;right:-4px;bottom:-45px;letter-spacing:-.12em}
+    .stamp-top{font:10px var(--mono);color:var(--red2);letter-spacing:.15em}
+    .stamp-mark{font-size:64px;font-weight:800;letter-spacing:-.1em;line-height:1}
+    .stamp-bottom{font:11px var(--mono);color:var(--muted);max-width:160px}
+    .about-copy p{color:var(--muted);font-size:15px;margin-bottom:18px}
+    .quick-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:32px}
+    .fact{padding:17px;background:var(--panel);border:1px solid var(--line)}
+    .fact strong{display:block;font-size:27px;color:var(--red2);letter-spacing:-.05em}
+    .fact span{font:10px var(--mono);color:var(--muted);text-transform:uppercase}
+    .skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .skill{padding:22px;background:linear-gradient(145deg,#1e1416,#151011);border:1px solid var(--line);transition:.25s}
+    .skill:hover{transform:translateY(-5px);border-color:#f0443880}
+    .skill-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+    .skill-icon{color:var(--red2);font:22px var(--mono)}
+    .skill h3{font-size:15px}.skill p{font-size:12px;color:var(--muted);margin-top:5px}
+    .skill-line{height:2px;background:#3a2729;margin-top:20px;overflow:hidden}.skill-line i{display:block;height:100%;width:0;background:var(--red);transition:width 1.2s ease}
+    .timeline{display:grid;gap:14px}
+    .job{display:grid;grid-template-columns:190px 1fr;gap:35px;padding:28px;background:var(--panel);border:1px solid var(--line);position:relative}
+    .job:before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--red);transform:scaleY(0);transform-origin:top;transition:.5s}
+    .job:hover:before{transform:scaleY(1)}
+    .job-date{font:11px var(--mono);color:var(--red2);line-height:1.8}
+    .job h3{font-size:20px;letter-spacing:-.03em}.job h4{font-size:13px;color:var(--muted);font-weight:600;margin:4px 0 14px}
+    .job ul{padding-left:18px;color:var(--muted);font-size:13px}.job li{margin:6px 0}
+    .project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+    .project{background:linear-gradient(145deg,#211618,#151011);border:1px solid var(--line);padding:30px;min-height:280px;display:flex;flex-direction:column;transition:.3s;position:relative;overflow:hidden}
+    .project:after{content:"";position:absolute;width:220px;height:220px;border:1px solid #f0443820;border-radius:50%;right:-95px;top:-95px;box-shadow:0 0 0 25px #f0443808,0 0 0 50px #f0443805;pointer-events:none}
+    .project:hover{transform:translateY(-6px);border-color:var(--red)}
+    .project-no{font-size:10px;color:var(--red2)}
+    .project h3{font-size:25px;letter-spacing:-.05em;margin:30px 0 10px}
+    .project p{color:var(--muted);font-size:13px;max-width:470px}
+    .code-link{margin-top:18px;align-self:flex-start;color:var(--red2);font:11px var(--mono);border-bottom:1px solid #f0443860;position:relative;z-index:1}
+    .tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:auto;padding-top:25px}
+    .tags span{font:10px var(--mono);color:#e9a3a0;border:1px solid #603438;padding:6px 9px;text-transform:uppercase}
+    .education-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .edu{padding:25px;background:var(--panel);border:1px solid var(--line)}
+    .edu .meta{font-size:10px;color:var(--red2)}.edu h3{font-size:18px;margin:12px 0 5px}.edu p{font-size:13px;color:var(--muted)}
+    .certs{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+    .certs a:hover{border-color:var(--red);color:var(--white)}
+    .certs span,.certs a{font-size:12px;color:var(--muted);border:1px solid var(--line);padding:10px 13px;background:#170f11}
+    .contact-panel{border:1px solid #713238;background:radial-gradient(ellipse at 90% 0%,#71212855,transparent 45%),linear-gradient(135deg,#241416,#130e10);padding:clamp(30px,6vw,70px);text-align:center}
+    .contact-panel h2{max-width:700px;margin:15px auto 18px}.contact-panel p{color:var(--muted);font-size:14px}
+    .contact-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:30px}
+    .contact-meta{display:flex;justify-content:center;gap:24px;flex-wrap:wrap;margin-top:32px;color:#a98f90;font:11px var(--mono)}
+    footer{padding:25px 0;color:#806c6d;font:10px var(--mono);letter-spacing:.1em;text-transform:uppercase}
+    footer .wrap{display:flex;justify-content:space-between;gap:15px}
+    .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
+    .cursor-glow{position:fixed;width:320px;height:320px;border-radius:50%;background:#f044380b;filter:blur(20px);pointer-events:none;z-index:-1;transform:translate(-50%,-50%)}
+    @media(max-width:950px){.menu{display:block}.nav-cta{display:none}.navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:#130d0f;padding:20px 24px 25px;flex-direction:column;gap:18px;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}}
+    @media(max-width:850px){.hero-grid{grid-template-columns:1fr}.hero-visual{min-height:300px}.orbit{width:280px}.about-grid{gap:25px}.skill-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:650px){.wrap{width:min(100% - 32px,1120px)}nav{height:66px}.navlinks{top:66px}.hero{padding-top:120px}.hero-visual{min-height:270px}.section-head{display:block}.section-side{margin-top:15px}.about-grid{grid-template-columns:1fr}.about-stamp{min-height:220px}.quick-facts{grid-template-columns:repeat(3,1fr)}.fact{padding:12px}.fact strong{font-size:22px}.skill-grid,.project-grid,.education-grid{grid-template-columns:1fr}.job{grid-template-columns:1fr;gap:10px;padding:22px}section{padding:80px 0}footer .wrap{display:block;text-align:center}footer span{display:block;margin-top:8px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+  </style>
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+  <div class="cursor-glow" id="glow"></div>
+  <div class="topbar"><nav class="wrap">
+    <a class="brand" href="#home">ARUN<span>KUMAR</span></a>
+    <div class="navlinks" id="navlinks">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    </div>
+    <a class="nav-cta" href="#contact">Let's connect ↗</a>
+    <button class="menu" id="menu" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  </nav></div>
+
+  <header class="hero" id="home"><div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="kicker">Data Analyst <span>·</span> MIS &amp; Reporting Specialist</div>
+      <h1>Turning data<br>into <span class="outline">direction.</span><br><span class="accent">One insight</span><br>at a time.</h1>
+      <p class="intro">Hi, I'm Arunkumar. I transform complex financial and operational data into clear dashboards, reliable reports and actionable business insights.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#projects">Explore my work ↗</a>
+        <a class="btn" href="assets/Arunkumar-Resume.pdf" download>Download resume ↓</a>
+      </div>
+      <div class="hero-note">Based in Chennai, India · Open to Data Analyst opportunities</div>
+    </div>
+    <div class="hero-visual" aria-label="Abstract data visualization">
+      <div class="orbit"><div class="orbit-core"><span>ARUN KUMAR</span></div><div class="orbit-label one">DATA → INSIGHT</div><div class="orbit-label two">SQL · PYTHON</div><div class="orbit-label three">POWER BI</div></div>
+    </div>
+  </div><div class="scroll-cue">Scroll to explore</div></header>
+
+  <main>
+    <section id="about"><div class="wrap">
+      <div class="section-head reveal"><div><div class="eyebrow">01 / The person behind the data</div><h2>About me<span class="accent">.</span></h2></div><p class="section-side">Curiosity meets structured thinking. That's where useful insights begin.</p></div>
+      <div class="about-grid">
+        <div class="about-stamp reveal"><div class="stamp-top">PROFILE / 2026</div><div class="stamp-mark">ARUN KUMAR<span class="accent">.</span></div><div class="stamp-bottom">DATA ANALYST<br>CHENNAI, INDIA</div></div>
+        <div class="about-copy reveal">
+          <p>Results-driven Data Analyst with 2+ years of experience in MIS reporting, business intelligence and dashboard development within the BFSI sector.</p>
+          <p>I work with financial and operational datasets, build automated reporting solutions, and create KPI dashboards that help teams understand performance and make data-driven decisions. My toolkit includes Power BI, SQL, Python and Advanced Excel.</p>
+          <p>I enjoy making complex information easier to understand — from cleaning raw data to presenting the final story through visual analytics.</p>
+          <div class="quick-facts">
+            <div class="fact"><strong data-count="2" data-suffix="+">2+</strong><span>Years experience</span></div>
+            <div class="fact"><strong data-count="35" data-suffix="%">35%</strong><span>Less reporting effort</span></div>
+            <div class="fact"><strong data-count="50000" data-suffix="+">50,000+</strong><span>Records analysed / month</span></div>
+          </div>
+        </div>
+      </div>
+    </div></section>
+
+    <section id="skills"><div class="wrap">
+      <div class="section-head reveal"><div><div class="eyebrow">02 / My toolkit</div><h2>Skills &amp; tools<span class="accent">.</span></h2></div><p class="section-side">The tools I use to explore, shape, analyse and communicate data.</p></div>
+      <div class="skill-grid">
+        <article class="skill reveal"><div class="skill-top"><div><h3>SQL</h3><p>MS SQL Server · MySQL · Joins · Aggregations</p></div><span class="skill-icon">⌘</span></div><div class="skill-line"><i data-width="88%"></i></div></article>
+        <article class="skill reveal"><div class="skill-top"><div><h3>Python</h3><p>Pandas · NumPy · Matplotlib · Seaborn</p></div><span class="skill-icon">Py</span></div><div class="skill-line"><i data-width="82%"></i></div></article>
+        <article class="skill reveal"><div class="skill-top"><div><h3>Power BI</h3><p>DAX · Data modelling · KPI dashboards</p></div><span class="skill-icon">▥</span></div><div class="skill-line"><i data-width="90%"></i></div></article>
+        <article class="skill reveal"><div class="skill-top"><div><h3>Advanced Excel</h3><p>Dashboards · VBA Macros · Automation</p></div><span class="skill-icon">▦</span></div><div class="skill-line"><i data-width="92%"></i></div></article>
+        <article class="skill reveal"><div class="skill-top"><div><h3>Data Analytics</h3><p>EDA · Cleaning · ETL · Trend analysis</p></div><span class="skill-icon">⌁</span></div><div class="skill-line"><i data-width="84%"></i></div></article>
+        <article class="skill reveal"><div class="skill-top"><div><h3>Data Integration</h3><p>REST API · Data extraction · Pipelines</p></div><span class="skill-icon">↗</span></div><div class="skill-line"><i data-width="76%"></i></div></article>
+      </div>
+    </div></section>
+
+    <section id="experience"><div class="wrap">
+      <div class="section-head reveal"><div><div class="eyebrow">03 / Where I've made an impact</div><h2>Experience<span class="accent">.</span></h2></div><p class="section-side">Building dependable reporting and improving the way teams work with data.</p></div>
+      <div class="timeline">
+        <article class="job reveal"><div class="job-date">JUN 2025 — PRESENT<br><span style="color:#806c6d">01 / CURRENT</span></div><div><h3>MIS Executive</h3><h4>Hinduja Leyland Finance</h4><ul><li>Prepare daily, weekly and monthly MIS reports covering collection performance, overdue accounts and legal recovery activities.</li><li>Generate branch-wise, region-wise and executive-wise collection reports to monitor recovery performance and pending cases.</li><li>Automate recurring reporting processes using Advanced Excel, reducing manual effort by 35%.</li><li>Analyse 50,000+ loan records monthly to identify KPI variance and performance gaps for branch-level corrective action.</li><li>Coordinate with collection and legal teams to consolidate case updates and deliver management reports on time.</li></ul></div></article>
+        <article class="job reveal"><div class="job-date">APR 2024 — MAY 2025<br><span style="color:#806c6d">02 / PREVIOUS</span></div><div><h3>MIS Executive</h3><h4>SDB Security Services Pvt Ltd</h4><ul><li>Managed, cleaned and validated workforce and revenue datasets, improving data accuracy by 20% through standardized checks.</li><li>Designed Excel dashboards tracking 8+ workforce and revenue KPIs to help management identify underperforming branches.</li><li>Delivered monthly performance reports with data-driven recommendations across service zones.</li><li>Performed data cleaning and preprocessing on raw HR and operations data to reduce reporting errors and improve month-on-month consistency.</li></ul></div></article>
+      </div>
+    </div></section>
+
+    <section id="projects"><div class="wrap">
+      <div class="section-head reveal"><div><div class="eyebrow">04 / Turning questions into answers</div><h2>Featured projects<span class="accent">.</span></h2></div><p class="section-side">A selection of analytics work using SQL, Python and Power BI.</p></div>
+      <div class="project-grid">
+        <article class="project reveal"><div class="project-no">PROJECT 01 / FEB 2026</div><h3>Blinkit Sales &amp; Operations Analysis</h3><p>Analysed sales, outlet performance and customer ratings. Used SQL to calculate key metrics, Python to clean and prepare data, and Power BI to build an interactive dashboard highlighting product and revenue trends.</p><div class="tags"><span>SQL</span><span>Power BI</span><span>Python</span><span>Pandas</span></div><a class="code-link" href="https://github.com/Arunkumarak17/blinkit_analysis" target="_blank" rel="noopener">View code on GitHub ↗</a></article>
+        <article class="project reveal"><div class="project-no">PROJECT 02 / DEC 2025</div><h3>Pizza Sales Analysis</h3><p>Performed KPI analysis on revenue trends, top-selling products and order patterns. Wrote SQL queries using joins, grouping and aggregate functions, then developed a dynamic Power BI dashboard for business intelligence reporting.</p><div class="tags"><span>SQL</span><span>Power BI</span><span>KPI Analysis</span></div><a class="code-link" href="https://github.com/Arunkumarak17/Pizza-Sales-Analysis" target="_blank" rel="noopener">View code on GitHub ↗</a></article>
+        <article class="project reveal"><div class="project-no">PROJECT 03</div><h3>Retail Sales Analysis</h3><p>Analysed retail sales data using SQL for data cleaning, transformation and KPI calculations, covering total revenue and sales trends.</p><div class="tags"><span>SQL</span><span>Data Cleaning</span><span>KPI Analysis</span></div><a class="code-link" href="https://github.com/Arunkumarak17/SQL_Project_Retail_Sales" target="_blank" rel="noopener">View code on GitHub ↗</a></article>
+        <article class="project reveal"><div class="project-no">PROJECT 04</div><h3>Library Management System</h3><p>Built in SQL Server to manage books and members, handle book issues and returns, and track overdue items.</p><div class="tags"><span>SQL Server</span><span>T-SQL</span></div><a class="code-link" href="https://github.com/Arunkumarak17/Library_Management_System" target="_blank" rel="noopener">View code on GitHub ↗</a></article>
+      </div>
+    </div></section>
+
+    <section id="education"><div class="wrap">
+      <div class="section-head reveal"><div><div class="eyebrow">05 / Learning never stops</div><h2>Education &amp; certifications<span class="accent">.</span></h2></div></div>
+      <div class="education-grid">
+        <article class="edu reveal"><div class="meta">AUG 2021 — MAY 2023</div><h3>Master of Business Administration</h3><p>Karpagam Academy of Higher Education · CGPA 8.02<br>Coimbatore, India</p></article>
+        <article class="edu reveal"><div class="meta">JUN 2018 — JUN 2021</div><h3>Bachelor of Business Administration</h3><p>Bharathidasan University · CGPA 7.79<br>Trichy, India</p></article>
+      </div>
+      <div class="certs reveal"><a href="https://www.udemy.com/certificate/UC-a1280796-f35d-43a3-832a-90eb8e16c72f/" target="_blank" rel="noopener">Data Analysis Professional Certificate — Udemy · Jan 2026 ↗</a><a href="https://www.udemy.com/certificate/UC-999767be-ab8a-4212-a149-567bf08f119d/" target="_blank" rel="noopener">API Certificate — Udemy ↗</a><a href="https://www.linkedin.com/learning/certificates/c4536bfbd802f587972cc6f8b3f1c9e87f3488839d9dff78b3838f36ea79b6c4" target="_blank" rel="noopener">Introduction to Career Skills in Data Analytics — LinkedIn · Dec 2025 ↗</a><a href="https://www.guvi.in/share-certificate/47b46H5698114su97R" target="_blank" rel="noopener">Master Data Science and Machine Learning — GUVI · May 2025 ↗</a></div>
+    </div></section>
+
+    <section id="contact"><div class="wrap"><div class="contact-panel reveal">
+      <div class="eyebrow">06 / Your next data story starts here</div><h2>Let's make data<br><span class="accent">work smarter.</span></h2>
+      <p>Open to Data Analyst, MIS and Reporting Analyst opportunities.</p>
+      <div class="contact-actions"><a class="btn primary" href="mailto:arunkumarb.1705@gmail.com">Email me ↗</a><a class="btn" href="tel:+918754273539">Call me ↗</a><a class="btn" href="https://www.linkedin.com/in/arunkumarb1705/" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn" href="https://github.com/Arunkumarak17" target="_blank" rel="noopener">GitHub ↗</a><button class="btn" id="copyEmail" type="button">Copy email ⧉</button></div>
+      <div class="contact-meta"><span>CHENNAI, INDIA</span><span>+91 8754273539</span><span>arunkumarb.1705@gmail.com</span></div>
+    </div></div></section>
+  </main>
+  <footer><div class="wrap"><span>© <span id="year"></span> ARUNKUMAR · DATA ANALYST</span><span>DESIGNED TO TURN DATA INTO DIRECTION ↗</span></div></footer>
+  <script>
+    const menu=document.getElementById('menu'), links=document.getElementById('navlinks');
+    menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',open);menu.textContent=open?'×':'☰'});
+    links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰'}));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');entry.target.querySelectorAll('[data-width]').forEach(bar=>bar.style.width=bar.dataset.width);observer.unobserve(entry.target)}}),{threshold:.14});
+    document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+    const countObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){const el=entry.target,goal=Number(el.dataset.count),suffix=el.dataset.suffix,duration=1100,start=performance.now();function tick(now){const p=Math.max(0,Math.min((now-start)/duration,1)),value=Math.floor(goal*(1-Math.pow(1-p,3)));el.textContent=value.toLocaleString('en-IN')+suffix;if(p<1)requestAnimationFrame(tick)}requestAnimationFrame(tick);countObserver.unobserve(el)}}),{threshold:.7});
+    if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('[data-count]').forEach(el=>countObserver.observe(el));
+    const glow=document.getElementById('glow');window.addEventListener('pointermove',e=>{glow.style.left=e.clientX+'px';glow.style.top=e.clientY+'px'},{passive:true});
+    document.getElementById('copyEmail').addEventListener('click',async()=>{const b=document.getElementById('copyEmail');try{await navigator.clipboard.writeText('arunkumarb.1705@gmail.com');b.textContent='Copied ✓'}catch{b.textContent='Email: arunkumarb.1705@gmail.com'}setTimeout(()=>b.textContent='Copy email ⧉',2200)});
+    const sections=[...document.querySelectorAll('main section')], navAs=[...links.querySelectorAll('a')];window.addEventListener('scroll',()=>{let current='';sections.forEach(s=>{if(scrollY>=s.offsetTop-160)current=s.id});navAs.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+current))},{passive:true});
+  </script>
+</body>
+</html>
